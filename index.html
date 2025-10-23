@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Desafio dos Criadores de Jogos - Multiplayer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Desafio dos Criadores de Jogos - Multiplayer</h1>
+
+    <div id="entrada-nomes" class="entrada-nomes">
+      <h2>Digite o nome dos jogadores</h2>
+      <input type="text" id="nomeJogador1" placeholder="Nome do Jogador 1" />
+      <input type="text" id="nomeJogador2" placeholder="Nome do Jogador 2" />
+      <button id="btnIniciar">Iniciar Jogo</button>
+    </div>
+
+    <div id="jogo" class="jogo oculto">
+      <div class="hud">
+        <div class="jogador ativo" id="jogador1">
+          <h3 id="nome1">Jogador 1</h3>
+          <p>❤️ Vida: <span id="vida1">100</span></p>
+          <p>💰 Ouro: <span id="ouro1">0</span></p>
+          <div class="barra-progresso-container">
+            <div class="barra-progresso" id="barraOuro1"></div>
+          </div>
+        </div>
+
+        <div class="jogador" id="jogador2">
+          <h3 id="nome2">Jogador 2</h3>
+          <p>❤️ Vida: <span id="vida2">100</span></p>
+          <p>💰 Ouro: <span id="ouro2">0</span></p>
+          <div class="barra-progresso-container">
+            <div class="barra-progresso" id="barraOuro2"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="status">
+        <h2>Turno de <span id="turnoNome"></span></h2>
+      </div>
+
+      <div class="opcoes">
+        <button class="opcao" id="opcaoBaú">Abrir Baú</button>
+        <div class="barra-probabilidade" id="barraBaú">
+          <div class="fill" id="fillBaú"></div>
+          <span class="percent" id="percentBaú"></span>
+        </div>
+
+        <button class="opcao" id="opcaoPonte">Atravessar Ponte</button>
+        <div class="barra-probabilidade" id="barraPonte">
+          <div class="fill" id="fillPonte"></div>
+          <span class="percent" id="percentPonte"></span>
+        </div>
+
+        <button class="opcao" id="opcaoCaverna">Entrar na Caverna</button>
+        <div class="barra-probabilidade" id="barraCaverna">
+          <div class="fill" id="fillCaverna"></div>
+          <span class="percent" id="percentCaverna"></span>
+        </div>
+      </div>
+
+      <div class="resultado" id="resultado"></div>
+
+      <button id="btnReiniciar" class="oculto">Jogar Novamente</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
